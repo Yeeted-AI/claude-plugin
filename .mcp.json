@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yeeted": {
+      "type": "http",
+      "url": "https://mcp.yeeted.ai/mcp"
+    }
+  }
+}

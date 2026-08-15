@@ -1,0 +1,12 @@
+{
+  "name": "yeeted",
+  "version": "0.1.0",
+  "description": "Deploy and manage AI-built apps on Yeeted: yeet code live in seconds, promote to production, attach managed databases, read logs, roll back.",
+  "author": {
+    "name": "Yeeted"
+  },
+  "homepage": "https://yeeted.ai",
+  "repository": "https://github.com/Yeeted-AI/claude-plugin",
+  "license": "MIT",
+  "keywords": ["deploy", "hosting", "paas", "yeeted", "mcp"]
+}

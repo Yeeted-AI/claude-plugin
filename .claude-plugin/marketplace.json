@@ -1,0 +1,14 @@
+{
+  "name": "yeeted",
+  "owner": {
+    "name": "Yeeted",
+    "url": "https://yeeted.ai"
+  },
+  "plugins": [
+    {
+      "name": "yeeted",
+      "source": "./",
+      "description": "Deploy and manage AI-built apps on Yeeted: yeet code live in seconds, promote to production, attach managed databases, read logs, roll back."
+    }
+  ]
+}
