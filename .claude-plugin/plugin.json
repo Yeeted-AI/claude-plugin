@@ -1,7 +1,7 @@
 {
   "name": "yeeted",
-  "version": "0.1.0",
-  "description": "Deploy and manage AI-built apps on Yeeted: yeet code live in seconds, promote to production, attach managed databases, read logs, roll back.",
+  "version": "0.2.3",
+  "description": "Deploy my app: deploy and host AI-built apps on Yeeted. Yeet code to a live URL, promote to production (Small Business and up, after the beta), attach managed databases, read logs, roll back.",
   "author": {
     "name": "Yeeted"
   },
